@@ -1,0 +1,363 @@
+*{
+    margin: 0%;
+    padding: 0;
+}
+header{
+    background-image:url(/images/desktop/image-hero.jpg) ;
+    background-size: cover;
+    background-position: center;
+    height: 97vh;
+    padding-inline: 90px;
+    padding-top: 30px;
+}
+header nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav h1{
+    color: white;
+}
+header nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    color: white;
+    gap: 20px;
+
+}
+.box-h {
+    position: relative;
+    top: 150px;
+    color: white;
+    text-transform: uppercase;
+    border: 2px solid white;
+    font-size:50px;
+    font-stretch: 150%;
+    letter-spacing: 3px;
+    margin-right: 50%;
+    padding: 40px;
+    font-weight: lighter;
+    
+    
+
+}
+.main{
+        background-color:white;
+        display: flex;
+        padding-inline: 90px;
+        padding-top: 70px;
+}
+.picture > img{
+    height: 500px;
+}
+.text{
+    height: 230px;
+    background-color:rgb(255, 255, 255);
+    padding-top: 90px;
+    padding-left: 80px;
+    margin-top: 182px;
+    margin-left: -140px;
+}
+.text > h4{
+     text-transform: uppercase;
+    font-size:50px;
+    font-stretch: 150%;
+    font-weight: lighter;
+    color: hsl(0, 1%, 32%);
+    margin-bottom: 40px;
+}
+.text > p{
+    color: hsl(0, 0%, 85%);
+}
+.our{
+    background-color:white;
+        display: flex;
+        padding-inline: 90px;
+        padding-top: 70px;
+        align-items: center;
+        justify-content: space-between;
+}
+.our > h4{
+     text-transform: uppercase;
+    font-size:50px;
+    font-stretch: 150%;
+    font-weight: lighter;
+    color: hsl(0, 1%, 32%);
+   
+}
+.our > button{
+padding-block: 10px;
+padding-inline: 30px;
+background-color: white;
+font-weight: bold;
+text-transform: uppercase;
+ letter-spacing: 2px;
+}
+.box{
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+     padding-inline: 90px;
+     row-gap: 30px;
+     column-gap: 20px;
+     margin-bottom: 80px;
+    
+}
+.box1{
+    background-image: url(/images/desktop/image-deep-earth.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+
+}
+.box2{
+background-image: url(/images/desktop/image-night-arcade.jpg);
+background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+}
+.box3{
+    background-image: url(/images/desktop/image-soccer-team.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+}
+.box4{
+    background-image: url(/images/desktop/image-grid.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+    
+}
+
+.box5{
+    background-image: url(/images/desktop/image-from-above.jpg);
+     background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+}
+.box6{
+    background-image: url(/images/desktop/image-pocket-borealis.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+      
+}
+.box7{
+    background-image: url(/images/desktop/image-curiosity.jpg);
+     background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+}
+.box8{
+    background-image: url(images/desktop/image-fisheye.jpg);
+      background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+}
+/* .box  p{
+  
+    
+    color: white;
+    text-transform: uppercase;
+    font-weight: lighter;
+   padding: 30px;
+     font-size:29px;
+         
+    
+
+} */
+footer{
+    height: 30vh;
+    background-color: black;
+    color: white;
+    padding-inline: 90px;
+    padding-top: 30px;
+
+}
+footer h3{
+    margin-bottom: 20px;
+}
+footer ul{
+   list-style: none;
+   display: flex;
+  column-gap: 19px;
+}
+footer ul li{
+    font-weight: lighter;
+    font-size: small;
+}
+.ft{
+    display: flex;
+    justify-content: space-between;
+}
+.last{
+    display: flex;
+    column-gap: 19px;
+    margin-bottom: 20px;
+   justify-content: end;
+}
+.ok p{
+ color: hsl(0, 1%, 73%) ;
+     font-weight: lighter;
+    font-size: smaller;
+}
+header nav ul li:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 3px;
+  
+}
+.our > button:hover{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+footer ul li:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 3px;
+}
+.a1:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 6px;
+}
+.a2:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 6px;
+}
+.a3:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 6px;
+}
+.a4:hover{
+    cursor: pointer;
+    border-bottom: 1.5px solid white;
+    padding-bottom: 6px;
+}
+.box1:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-deep-earth.jpg);
+ opacity: 0.3;
+ 
+
+}
+.box2:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-night-arcade.jpg);
+ opacity: 0.3;
+ 
+
+}
+.box3:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-soccer-team.jpg);
+ opacity: 0.3;
+ 
+ 
+
+}   
+.box4:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-grid.jpg);
+ opacity: 0.3;
+ 
+
+}
+.box5:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-from-above.jpg);
+ opacity: 0.3;
+ 
+
+}
+.box6:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-pocket-borealis.jpg);
+ opacity: 0.3;
+ 
+
+}
+.box7:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-curiosity.jpg);
+ opacity: 0.75;
+ color: black;
+
+}
+.box8:hover{
+cursor: pointer;
+  background-image: url(/images/desktop/image-fisheye.jpg);
+ opacity: 0.75;
+ color: black;
+ 
+
+}
